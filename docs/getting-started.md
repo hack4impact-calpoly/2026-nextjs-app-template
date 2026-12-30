@@ -37,7 +37,15 @@ Welcome to the getting started page! Here is all you need to know to get this re
    6. Click "Require a pull request before merging" with the following settings
    7. Save Changes  
       <img src="./images/require-code-review.png" alt="Require Code Review" width="500"/>
-4. See [template-features.md](./template-features.md) for features included in this template repository.
+4. (Optional) Adding Env variables to the repo
+   1. Click the Settings button on the top bar
+   2. Click the Environments tab on the left sidebar
+   3. Click add New environment
+   4. Add project TL's as reviewers
+   5. Enable Prevent self review and Protected Branches only
+      <img src="./images/environment-settings.png" alt="Environment Settings" width="500">
+5. Update CODEOWNERS file (Found in .github folder)
+6. See [template-features.md](./template-features.md) for features included in this template repository.
 
 ## Helpful commands
 
